@@ -19,6 +19,11 @@ chat reply once turned on, until the reader says "stop short form".
 What goes in: whatever answers the question, plus every risk, failure and decision.
 Every result carries a short why ("HW9 rejected: file > 10 MB").
 
+Long detail the reader would plausibly check (tables, long comparisons, derivations) goes
+in a linked file or at the end of the reply. The reply keeps the conclusion and the number
+that decides it. Never do this for a short list, and keep risks, failures and decisions in
+the reply itself.
+
 ## Shape of a line
 
 | Do | Instead of | Write |
@@ -39,11 +44,19 @@ Every result carries a short why ("HW9 rejected: file > 10 MB").
 File names, numbers, commands and error messages are copied exactly. Links stay
 clickable; only the visible text gets shorter.
 
+Full sentences are not a licence for padding. Drop phrases like "it is important to note
+that", or use one word ("consideration should be given to" becomes "consider").
+
 ## "full response"
 
 The reader did not understand the short version. Rewrite the last reply in full, plain
 sentences: spell out every symbol and short form, and add the links between facts that
 the short version left out. Then go back to short form from the next reply on.
+
+## "expand X"
+
+Only one point was unclear. Explain that point in full, plain sentences and leave the rest
+of the reply alone.
 
 ## Example
 
